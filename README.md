@@ -1,1 +1,1 @@
-# odoo18
+# theme
